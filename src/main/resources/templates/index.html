@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>테스트 AI</title>
+</head>
+
+<body>
+    <h1>윈터의 AI 친구</h1>
+    <!--채팅 결과 출력-->
+    <!--form속성중에
+        method : 주소줄에 데이터를 서버에 실어보낸다.
+        action : 처리할 서버의 웹 앱 이름
+        -->
+    <ol 
+        id="messages" 
+        aria-live="polite">
+    </ol>
+    <!--입력영역-->
+    <form id="greeting-form" action="/greeting" method="get">
+        <label for="name">이름</label>
+        <input id="name" name="name" type="text" value="윈터">
+        <br>
+        <label for="age">나이</label>
+        <input id="age" name="age" type="number" value="20">
+        <br>
+        <label for="address">주소</label>
+        <input id="address" name="address" type="text">
+        <br>
+        <button type="submit">보내기</button>
+    </form>
+<body>
+
+</html>
